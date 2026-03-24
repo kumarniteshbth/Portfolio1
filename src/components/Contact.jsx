@@ -7,9 +7,9 @@ import emailjs from '@emailjs/browser';
 // 🔧 PASTE YOUR EMAILJS CREDENTIALS BELOW
 // Sign up free at https://www.emailjs.com
 // ─────────────────────────────────────────────────────────
-const EMAILJS_SERVICE_ID = 'service_idkzlza';   // e.g. 'service_abc123'
-const EMAILJS_TEMPLATE_ID = 'template_syr3spu';  // e.g. 'template_xyz456'
-const EMAILJS_PUBLIC_KEY = 'QI-CO52CI9BbuqaGt';   // e.g. 'A1B2C3D4E5F6G7H8'
+const EMAILJS_SERVICE_ID = 'service_taswmtj';   // e.g. 'service_abc123'
+const EMAILJS_TEMPLATE_ID = 'template_26oqb0e';  // e.g. 'template_xyz456'
+const EMAILJS_PUBLIC_KEY = 'bED76V3XN0miwnGJ7';   // e.g. 'A1B2C3D4E5F6G7H8'
 // ─────────────────────────────────────────────────────────
 
 const Contact = () => {
@@ -73,11 +73,11 @@ const Contact = () => {
             className="w-full lg:w-1/3 space-y-8"
           >
             {[
-              { icon: <FiMail size={24} />, title: 'Email', content: 'kumaraaditya6318@gmail.com', href: 'mailto:kumaraaditya6318@gmail.com' },
+              { icon: <FiMail size={24} />, title: 'Email', content: 'kumarniteshbth012@gmail.com', href: 'mailto:kumaraaditya6318@gmail.com' },
               { icon: <FiMapPin size={24} />, title: 'Location', content: 'Phagwara, Punjab' },
-              { icon: <FiPhone size={24} />, title: 'Phone', content: '+91-7671874804' },
+              { icon: <FiPhone size={24} />, title: 'Phone', content: '+91-9304318239' },
             ].map((item, i) => (
-              <motion.div 
+              <motion.div
                 key={i}
                 variants={{
                   hidden: { opacity: 0, x: -30 },
@@ -118,7 +118,7 @@ const Contact = () => {
                   <input
                     type="text"
                     id="name"
-                    name="from_name"
+                    name="name"
                     required
                     disabled={status === 'loading'}
                     className="w-full px-4 py-3 rounded-xl bg-white dark:bg-dark-100 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all dark:text-white disabled:opacity-60"
@@ -130,7 +130,7 @@ const Contact = () => {
                   <input
                     type="email"
                     id="email"
-                    name="from_email"
+                    name="email"
                     required
                     disabled={status === 'loading'}
                     className="w-full px-4 py-3 rounded-xl bg-white dark:bg-dark-100 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all dark:text-white disabled:opacity-60"

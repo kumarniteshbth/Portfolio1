@@ -7,14 +7,14 @@ const EXP_DATA = [
     title: 'Bachelor of Technology - Computer Science',
     organization: 'Lovely Professional University | Phagwara, Punjab',
     date: 'Aug 2023 - Present',
-    description: 'Current CGPA: 7.12. Core coursework encompasses Data Structures, Algorithms, Operating Systems, and Object-Oriented Programming.',
+    description: 'Current CGPA: 7.02. Core coursework encompasses Data Structures, Algorithms, Operating Systems, and Object-Oriented Programming.',
   },
   {
     type: 'Training',
-    title: 'Think Design Prototype - Summer Training',
-    organization: 'Certificate Program',
-    date: 'Jun 2025 - Jul 2025',
-    description: 'Conceptualized and prototyped a user-focused mental-wellness application enhancing mindfulness. Executed continuous design refinements based on core UX methodologies using Figma and Canva.',
+    title: 'Data Structures & Algorithms with C++',
+    organization: 'CipherSchools | Certificate Program (Conducted for LPU Students)',
+    date: 'May 2025 – Jun 2025',
+    description: 'Completed intensive DSA training covering core data structures (Arrays, Linked Lists, Stacks, Queues), sorting & searching algorithms (Bubble, Selection, Insertion Sort, Binary Search), and Tree/Graph problems using DFS/BFS. Credential ID: CSW2025-13155.',
   },
   {
     type: 'Certifications',
@@ -25,7 +25,7 @@ const EXP_DATA = [
   },
   {
     type: 'Achievement',
-    title: 'HackerRank & NPTEL Recognitions',
+    title: 'NPTEL Recognitions',
     organization: 'Programming Platforms',
     date: 'Feb 2025 - Apr 2025',
     description: 'Achieved Elite Grade in NPTEL Cloud Computing. Earned 3-star proficiency in C and 2-star proficiency in Python on HackerRank.',
@@ -33,9 +33,9 @@ const EXP_DATA = [
   {
     type: 'Education',
     title: 'Intermediate & Matriculation',
-    organization: "M.R.D Inter College & Dr. M.L Das's Academy | Muzaffarpur, Bihar",
+    organization: "M.K.D Public School | Motihari, Bihar& Sarswati Vidya Mandir | Bettiah, Bihar",
     date: 'Jun 2020 - Apr 2023',
-    description: 'Completed Intermediate with 78% (2022-2023) and Matriculation with 65% (2020-2021).',
+    description: 'Completed Intermediate with 72.6% (2021-2023) and Matriculation with 72.6% (2020-2021).',
   }
 ];
 
@@ -56,15 +56,15 @@ const Experience = () => {
 
         <div className="max-w-4xl mx-auto relative">
           {/* Timeline Line */}
-          <motion.div 
+          <motion.div
             initial={{ height: 0 }}
             whileInView={{ height: '100%' }}
             viewport={{ once: true }}
             transition={{ duration: 1.5, ease: "easeInOut" }}
             className="absolute left-[15px] md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary-500 via-primary-400 to-slate-300 dark:to-slate-700 transform md:-translate-x-1/2"
           ></motion.div>
-          
-          <motion.div 
+
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -87,28 +87,26 @@ const Experience = () => {
                   visible: { opacity: 1, y: 0 }
                 }}
                 transition={{ duration: 0.6 }}
-                className={`relative flex items-center justify-between md:justify-normal w-full ${
-                  index % 2 === 0 ? 'md:flex-row-reverse' : 'md:flex-row'
-                }`}
+                className={`relative flex items-center justify-between md:justify-normal w-full ${index % 2 === 0 ? 'md:flex-row-reverse' : 'md:flex-row'
+                  }`}
               >
                 {/* Timeline Dot */}
-                <motion.div 
+                <motion.div
                   initial={{ scale: 0 }}
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: 0.5 + (index * 0.1), duration: 0.4 }}
                   className="absolute left-[15px] md:left-1/2 w-4 h-4 rounded-full bg-primary-500 border-4 border-slate-50 dark:border-dark-300 transform -translate-x-1/2 md:-translate-x-1/2 z-10 shadow-[0_0_10px_rgba(34,197,94,0.5)]"
                 ></motion.div>
-                
+
                 {/* Empty Space for alignment on Desktop */}
                 <div className="hidden md:block md:w-[calc(50%-30px)]"></div>
-                
+
                 {/* Content Card */}
-                <motion.div 
+                <motion.div
                   whileHover={{ scale: 1.02 }}
-                  className={`w-[calc(100%-40px)] md:w-[calc(50%-30px)] ml-auto md:ml-0 glass-card p-6 rounded-2xl border-l-4 border-primary-500 shadow-sm hover:shadow-md transition-all ${
-                  index % 2 === 0 ? 'md:mr-auto' : 'md:ml-auto'
-                }`}>
+                  className={`w-[calc(100%-40px)] md:w-[calc(50%-30px)] ml-auto md:ml-0 glass-card p-6 rounded-2xl border-l-4 border-primary-500 shadow-sm hover:shadow-md transition-all ${index % 2 === 0 ? 'md:mr-auto' : 'md:ml-auto'
+                    }`}>
                   <div className="flex justify-between items-center mb-2 flex-wrap gap-2">
                     <span className="text-primary-500 text-sm font-bold uppercase tracking-wider">{item.type}</span>
                     <span className="text-slate-500 dark:text-slate-400 text-xs font-medium bg-slate-200 dark:bg-slate-800 px-2 py-1 rounded-md">{item.date}</span>

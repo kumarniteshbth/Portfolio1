@@ -5,21 +5,21 @@ import { FiExternalLink, FiX, FiAward, FiCalendar, FiStar } from 'react-icons/fi
 const CERTIFICATES_DATA = [
   {
     id: 1,
-    title: 'Design Thinking & Figma',
-    fullTitle: 'Summer Training on Design Thinking & Figma',
-    issuer: 'Lovely Professional University',
-    issuerShort: 'LPU',
+    title: 'Data Structures & Algorithms',
+    fullTitle: 'Training in Data Structures & Algorithms',
+    issuer: 'CipherSchools',
+    issuerShort: 'CipherSchools',
     description:
-      "Completed an intensive summer training program on Design Thinking methodologies and Figma prototyping, earning a Certificate of Merit with Grade A from LPU's Centre for Professional Enhancement.",
-    date: 'June – July 2025',
-    badge: 'Certificate of Merit · Grade A',
-    color: 'from-violet-500 to-purple-600',
-    lightColor: 'bg-violet-50 dark:bg-violet-900/20',
-    textColor: 'text-violet-600 dark:text-violet-400',
-    borderColor: 'border-violet-200 dark:border-violet-800',
-    icon: '🎨',
-    driveLink: 'https://drive.google.com/file/d/16Ft7MfUNFhvmJ5q_KvW8mDGJ13LnMiLt/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=16Ft7MfUNFhvmJ5q_KvW8mDGJ13LnMiLt&sz=w800',
+      'Successfully completed intensive training in Data Structures & Algorithms from CipherSchools (conducted for LPU students), demonstrating proficiency in core computational concepts and algorithmic problem-solving. Credential ID: CSW2025-13155.',
+    date: 'July 2025',
+    badge: 'Certificate of Completion',
+    color: 'from-orange-500 to-amber-600',
+    lightColor: 'bg-orange-50 dark:bg-orange-900/20',
+    textColor: 'text-orange-600 dark:text-orange-400',
+    borderColor: 'border-orange-200 dark:border-orange-800',
+    icon: '💻',
+    driveLink: 'https://drive.google.com/file/d/1YJ8VN1AUvEAb8hEE7jxoUDQR5V3v0hr0/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1YJ8VN1AUvEAb8hEE7jxoUDQR5V3v0hr0&sz=w800',
   },
   {
     id: 2,
@@ -28,7 +28,7 @@ const CERTIFICATES_DATA = [
     issuer: 'NPTEL – IIT Kharagpur',
     issuerShort: 'NPTEL',
     description:
-      'Successfully completed the NPTEL 12-week Cloud Computing certification by IIT Kharagpur, covering core cloud concepts, architectures, and deployment models with a final score of 58%.',
+      'Successfully completed the NPTEL 12-week Cloud Computing certification by IIT Kharagpur, covering core cloud concepts, architectures, and deployment models with a final score of 55%.',
     date: 'Jan – Apr 2025',
     badge: 'NPTEL Online Certification',
     color: 'from-blue-500 to-cyan-500',
@@ -36,8 +36,8 @@ const CERTIFICATES_DATA = [
     textColor: 'text-blue-600 dark:text-blue-400',
     borderColor: 'border-blue-200 dark:border-blue-800',
     icon: '☁️',
-    driveLink: 'https://drive.google.com/file/d/1lVSS6VnpJV2CsPgOUkmDeQdbOWUdosh_/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=1lVSS6VnpJV2CsPgOUkmDeQdbOWUdosh_&sz=w800',
+    driveLink: 'https://drive.google.com/file/d/1Ji5ZQGTfevDjvYR7v2dM1NRH9AZdHeKQ/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1Ji5ZQGTfevDjvYR7v2dM1NRH9AZdHeKQ&sz=w800',
   },
   {
     id: 3,
@@ -54,8 +54,8 @@ const CERTIFICATES_DATA = [
     textColor: 'text-emerald-600 dark:text-emerald-400',
     borderColor: 'border-emerald-200 dark:border-emerald-800',
     icon: '🤖',
-    driveLink: 'https://drive.google.com/file/d/1p5CZ9vWIFtOUC4EBTfYHYHz-YpgeUTyf/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=1p5CZ9vWIFtOUC4EBTfYHYHz-YpgeUTyf&sz=w800',
+    driveLink: 'https://drive.google.com/file/d/1tBNd6pH4VOG6fxjbBYVs7lvjdL2TCxSG/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1tBNd6pH4VOG6fxjbBYVs7lvjdL2TCxSG&sz=w800',
   },
   {
     id: 4,
@@ -72,8 +72,8 @@ const CERTIFICATES_DATA = [
     textColor: 'text-orange-600 dark:text-orange-400',
     borderColor: 'border-orange-200 dark:border-orange-800',
     icon: '⚙️',
-    driveLink: 'https://drive.google.com/file/d/1DBOLMpH5MLhAZgx3_hvVaofUEEgfj58Z/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=1DBOLMpH5MLhAZgx3_hvVaofUEEgfj58Z&sz=w800',
+    driveLink: 'https://drive.google.com/file/d/1A6CEkwdbW_CNE0VCdNwUT4692--G0hUT/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1A6CEkwdbW_CNE0VCdNwUT4692--G0hUT&sz=w800',
   },
   {
     id: 5,
@@ -90,8 +90,8 @@ const CERTIFICATES_DATA = [
     textColor: 'text-green-600 dark:text-green-400',
     borderColor: 'border-green-200 dark:border-green-800',
     icon: '🌐',
-    driveLink: 'https://drive.google.com/file/d/1KlfTafE5kEk1054JbFIng53H3WV19bmc/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=1KlfTafE5kEk1054JbFIng53H3WV19bmc&sz=w800',
+    driveLink: 'https://drive.google.com/file/d/1ViYIaA3BwGETe1WxG_7fq2_uvmdH2uAc/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1ViYIaA3BwGETe1WxG_7fq2_uvmdH2uAc&sz=w800',
   },
   {
     id: 6,
@@ -108,8 +108,8 @@ const CERTIFICATES_DATA = [
     textColor: 'text-pink-600 dark:text-pink-400',
     borderColor: 'border-pink-200 dark:border-pink-800',
     icon: '✨',
-    driveLink: 'https://drive.google.com/file/d/1cT5QgSh4gnTbwl4VWdxNZUr9gPupa7_B/view?usp=drive_link',
-    previewUrl: 'https://drive.google.com/thumbnail?id=1cT5QgSh4gnTbwl4VWdxNZUr9gPupa7_B&sz=w800',
+    driveLink: 'https://drive.google.com/file/d/1ZzUdSujUSAk8hByHxnMGAnBUniZXlG5W/view?usp=sharing',
+    previewUrl: 'https://drive.google.com/thumbnail?id=1ZzUdSujUSAk8hByHxnMGAnBUniZXlG5W&sz=w800',
   },
 ];
 
@@ -239,7 +239,7 @@ const Certificates = () => {
         </motion.div>
 
         {/* Cards grid */}
-        <motion.div 
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
@@ -273,7 +273,7 @@ const Certificates = () => {
               <div className="p-6 flex flex-col flex-grow">
                 {/* Icon + issuer */}
                 <div className="flex items-center gap-3 mb-4">
-                  <motion.div 
+                  <motion.div
                     whileHover={{ rotate: 15 }}
                     className={`text-3xl w-14 h-14 flex items-center justify-center rounded-2xl ${cert.lightColor} flex-shrink-0`}
                   >
@@ -305,7 +305,7 @@ const Certificates = () => {
                   <span className={`text-xs font-semibold ${cert.textColor} ${cert.lightColor} px-3 py-1 rounded-full`}>
                     {cert.badge}
                   </span>
-                  <motion.span 
+                  <motion.span
                     whileHover={{ x: 3 }}
                     className="text-xs text-slate-400 dark:text-slate-500 flex items-center gap-1 group-hover:text-primary-500 transition-colors"
                   >

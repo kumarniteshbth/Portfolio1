@@ -3,9 +3,9 @@ import { motion } from 'framer-motion';
 
 const SKILLS_DATA = [
   { category: 'Languages', items: ['Python', 'C/C++', 'Java', 'Data Structures', 'Algorithms'] },
-  { category: 'Frameworks & Libraries', items: ['ReactJS', 'NodeJS', 'Express', 'HTML & CSS', 'Bootstrap', 'Tailwind CSS'] },
-  { category: 'Tools & Platforms', items: ['MySQL', 'MongoDB', 'Git', 'GitHub', 'Figma', 'Postman'] },
-  { category: 'CS Fundamentals & Soft Skills', items: ['Operating Systems', 'Computer Networks', 'OOP', 'Time Management', 'Leadership', 'Problem-Solving'] },
+  { category: 'Frameworks & Libraries', items: ['ReactJS', 'NodeJS', 'Express', 'HTML & CSS', 'Tailwind CSS'] },
+  { category: 'Tools & Platforms', items: ['MySQL', 'MongoDB', 'Git', 'GitHub', 'Postman'] },
+  { category: 'CS Fundamentals & Soft Skills', items: ['Operating Systems', 'Computer Networks', 'OOP', 'Time Management', 'Leadership', 'Problem-Solver'] },
 ];
 
 const Skills = () => {

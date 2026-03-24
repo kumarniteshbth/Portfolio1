@@ -10,7 +10,7 @@ const Footer = () => {
 
           <div className="text-center md:text-left">
             <Link to="home" smooth={true} duration={500} className="cursor-pointer text-2xl font-bold text-gradient mb-2 inline-block">
-              Aditya.
+              Nitesh.
             </Link>
             <p className="text-slate-500 dark:text-slate-400 text-sm">
               Building responsive and accessible digital experiences.
@@ -18,9 +18,9 @@ const Footer = () => {
           </div>
 
           <div className="flex items-center gap-6">
-            <SocialIcon href="https://github.com/Aditya2846" icon={<FiGithub />} />
-            <SocialIcon href="https://www.linkedin.com/in/aditya-kumar-ak7671/" icon={<FiLinkedin />} />
-            <SocialIcon href="mailto:kumaraaditya6318@gmail.com" icon={<FiMail />} />
+            <SocialIcon href="https://github.com/kumarniteshbth" icon={<FiGithub />} />
+            <SocialIcon href="https://www.linkedin.com/in/niteshkumarbth/" icon={<FiLinkedin />} />
+            <SocialIcon href="mailto:kumarniteshbth012@gmail.com" icon={<FiMail />} />
           </div>
         </div>
 

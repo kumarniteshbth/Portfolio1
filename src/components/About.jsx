@@ -27,9 +27,9 @@ const About = () => {
             <div className="relative group max-w-sm w-full">
               <div className="absolute -inset-2 bg-gradient-to-r from-primary-600 to-emerald-400 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
               <div className="relative aspect-square md:aspect-auto md:h-[400px] w-full rounded-2xl overflow-hidden glass border-2 border-white/20 dark:border-white/5 flex items-center justify-center bg-slate-100 dark:bg-dark-100">
-                <img 
-                  src="https://avatars.githubusercontent.com/u/148906558?v=4" 
-                  alt="Nitesh Kumar" 
+                <img
+                  src="https://avatars.githubusercontent.com/u/148906558?v=4"
+                  alt="Nitesh Kumar"
                   className="w-full h-full object-cover object-center grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105"
                 />
               </div>
@@ -46,16 +46,16 @@ const About = () => {
             <h3 className="text-2xl font-semibold dark:text-white">
               Hi, I'm Nitesh Kumar. A <span className="text-primary-500">Computer Science</span> student and passionate developer.
             </h3>
-            
+
             <p className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
               I am pursuing my Bachelor of Technology in Computer Science and Engineering from Lovely Professional University. I love solving problems using strong foundation in Data Structures and Algorithms combined with a diverse tech stack spanning across ReactJS, NodeJS, MongoDB, and Python.
             </p>
-            
+
             <p className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
               Whether working on an AI-enabled Ticketing System or engineering a Precision Pesticide Identification Machine Learning model, I enjoy applying technical skills to create meaningful and impactful digital products. Let's create something truly spectacular together.
             </p>
 
-            <motion.div 
+            <motion.div
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
@@ -73,11 +73,11 @@ const About = () => {
             >
               {[
                 { label: 'Projects Built', value: '5+' },
-                { label: 'CGPA at LPU', value: '7.12' },
-                { label: 'HackerRank Certified', value: 'C & Py' },
+                { label: 'CGPA at LPU', value: '7.02' },
+                { label: 'HackerRank Certified', value: 'C++ & DSA' },
                 { label: 'Certifications', value: '5+' },
               ].map((stat, i) => (
-                <motion.div 
+                <motion.div
                   key={i}
                   variants={{
                     hidden: { opacity: 0, scale: 0.8 },

@@ -31,7 +31,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
         {/* Logo */}
         <Link to="home" smooth={true} duration={500} className="cursor-pointer text-2xl font-bold text-gradient">
-          Aditya.
+          Nitesh.
         </Link>
 
         {/* Desktop Nav */}

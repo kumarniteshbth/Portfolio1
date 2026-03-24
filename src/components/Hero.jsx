@@ -77,7 +77,7 @@ const Hero = () => {
             },
           }}
         >
-          <motion.h2 
+          <motion.h2
             variants={{
               hidden: { opacity: 0, y: 20 },
               visible: { opacity: 1, y: 0 }
@@ -87,8 +87,8 @@ const Hero = () => {
           >
             Hello, World! I am
           </motion.h2>
-          
-          <motion.h1 
+
+          <motion.h1
             variants={{
               hidden: { opacity: 0, y: 20 },
               visible: { opacity: 1, y: 0 }
@@ -96,10 +96,10 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
             className="text-5xl md:text-7xl font-bold mb-6 tracking-tight"
           >
-            Aditya Kumar
+            Nitesh Kumar
           </motion.h1>
-          
-          <motion.h3 
+
+          <motion.h3
             variants={{
               hidden: { opacity: 0, y: 20 },
               visible: { opacity: 1, y: 0 }
@@ -120,8 +120,8 @@ const Hero = () => {
               />
             </span>
           </motion.h3>
-          
-          <motion.p 
+
+          <motion.p
             variants={{
               hidden: { opacity: 0, y: 20 },
               visible: { opacity: 1, y: 0 }
@@ -132,8 +132,8 @@ const Hero = () => {
             I build exceptional and accessible digital experiences for the web.
             Passionate about transforming ideas into elegant, blazing-fast, and scalable applications.
           </motion.p>
-          
-          <motion.div 
+
+          <motion.div
             variants={{
               hidden: { opacity: 0, y: 20 },
               visible: { opacity: 1, y: 0 }
@@ -158,30 +158,20 @@ const Hero = () => {
               Contact Me
             </Link>
             <button
-              onClick={() => {
-                const viewLink = 'https://drive.google.com/file/d/1MhaIMKn5KZPEtmEYRM-ZbzucXeuPOCuX/view?usp=drive_link';
-                const downloadLink = 'https://drive.google.com/uc?export=download&id=1MhaIMKn5KZPEtmEYRM-ZbzucXeuPOCuX';
-                window.open(viewLink, '_blank');
-                setTimeout(() => window.location.href = downloadLink, 1000);
-              }}
+              onClick={() => window.open('https://drive.google.com/file/d/1vwMuMzy9gZS81qd9kXyYiSYTraWqgLgy/view?usp=sharing', '_blank')}
               className="cursor-pointer px-8 py-3 rounded-full border-2 border-primary-500 text-primary-500 hover:bg-primary-50 dark:hover:bg-primary-900/20 hover:scale-105 active:scale-95 transition-all font-medium text-lg w-full sm:w-auto text-center inline-flex items-center justify-center gap-2"
             >
               <FiDownload size={18} /> CV (V1)
             </button>
             <button
-              onClick={() => {
-                const viewLink = 'https://drive.google.com/file/d/1jAoyONxem3QWI5NAKMM3A_WeupRWGtH_/view?usp=drive_link';
-                const downloadLink = 'https://drive.google.com/uc?export=download&id=1jAoyONxem3QWI5NAKMM3A_WeupRWGtH_';
-                window.open(viewLink, '_blank');
-                setTimeout(() => window.location.href = downloadLink, 1000);
-              }}
+              onClick={() => window.open('https://drive.google.com/file/d/1xw5NegMAHPDUUGrHB3RD-cYlDfFLbIJ1/view?usp=sharing', '_blank')}
               className="cursor-pointer px-8 py-3 rounded-full border-2 border-primary-500 text-primary-500 hover:bg-primary-50 dark:hover:bg-primary-900/20 hover:scale-105 active:scale-95 transition-all font-medium text-lg w-full sm:w-auto text-center inline-flex items-center justify-center gap-2"
             >
               <FiDownload size={18} /> CV (V2)
             </button>
           </motion.div>
-          
-          <motion.div 
+
+          <motion.div
             variants={{
               hidden: { opacity: 0 },
               visible: { opacity: 1 }
@@ -189,9 +179,9 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center gap-6"
           >
-            <SocialIcon href="https://github.com/Aditya2846" icon={<FiGithub />} />
-            <SocialIcon href="https://www.linkedin.com/in/aditya-kumar-ak7671/" icon={<FiLinkedin />} />
-            <SocialIcon href="mailto:kumaraaditya6318@gmail.com" icon={<FiMail />} />
+            <SocialIcon href="https://github.com/kumarniteshbth" icon={<FiGithub />} />
+            <SocialIcon href="https://www.linkedin.com/in/niteshkumarbth/" icon={<FiLinkedin />} />
+            <SocialIcon href="mailto:kumarniteshbth012@gmail.com" icon={<FiMail />} />
           </motion.div>
         </motion.div>
       </div>
