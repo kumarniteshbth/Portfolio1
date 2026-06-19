@@ -4,6 +4,15 @@ import { FiGithub, FiExternalLink, FiVideo } from 'react-icons/fi';
 
 const PROJECTS_DATA = [
   {
+    title: 'Measure Your Scientific Temper',
+    description: 'A web-based platform to evaluate and enhance scientific literacy and scientific temper among individuals through structured assessments and performance analysis. Features secure user authentication, assessment management, result tracking, responsive interfaces, and database-driven functionalities for efficient data collection, storage, and reporting.',
+    image: 'https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=600&h=400&fit=crop',
+    tags: ['Laravel', 'PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    github: 'https://github.com/kumarniteshbth/scieval-platform',
+    live: 'https://scieval-platform.onrender.com/',
+    date: 'Jun 2026',
+  },
+  {
     title: 'Apollo Hospital Management System',
     description: 'A full-stack hospital management system for managing patients, doctors, appointments, billing, and medical records. Built with PHP & MySQL backend featuring role-based authentication, reducing admin workload by 40% and improving data retrieval speed by 55%.',
     image: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?q=80&w=600&h=400&fit=crop',

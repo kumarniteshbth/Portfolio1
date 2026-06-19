@@ -24,14 +24,14 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* <div className="mt-8 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="mt-8 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-slate-500 dark:text-slate-400 text-sm">
-            &copy; {new Date().getFullYear()} Aditya Kumar. All rights reserved.
+            &copy; {new Date().getFullYear()} Nitesh Kumar. All rights reserved.
           </p>
           <p className="text-slate-400 dark:text-slate-500 text-xs">
             Built with React &amp; Tailwind CSS
           </p>
-        </div> */}
+        </div>
       </div>
     </footer>
   );

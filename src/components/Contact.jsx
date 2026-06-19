@@ -73,7 +73,7 @@ const Contact = () => {
             className="w-full lg:w-1/3 space-y-8"
           >
             {[
-              { icon: <FiMail size={24} />, title: 'Email', content: 'kumarniteshbth012@gmail.com', href: 'mailto:kumaraaditya6318@gmail.com' },
+              { icon: <FiMail size={24} />, title: 'Email', content: 'kumarniteshbth012@gmail.com', href: 'mailto:kumarniteshbth012@gmail.com' },
               { icon: <FiMapPin size={24} />, title: 'Location', content: 'Phagwara, Punjab' },
               { icon: <FiPhone size={24} />, title: 'Phone', content: '+91-9304318239' },
             ].map((item, i) => (

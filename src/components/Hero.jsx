@@ -1,66 +1,55 @@
-import React, { useCallback } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { Typewriter } from 'react-simple-typewriter';
-import Particles from 'react-tsparticles';
-import { loadSlim } from 'tsparticles-slim';
 import { FiGithub, FiLinkedin, FiMail, FiDownload } from 'react-icons/fi';
 import { Link } from 'react-scroll';
 
+// Animated floating dots — replaces react-tsparticles (v2/v3 mismatch)
+const ParticleDot = ({ style }) => (
+  <span
+    className="absolute rounded-full bg-primary-500 animate-pulse"
+    style={style}
+  />
+);
+
 const Hero = () => {
-  const particlesInit = useCallback(async engine => {
-    // Only load the required plugins
-    await loadSlim(engine);
-  }, []);
+  // Generate deterministic-ish positions for SSR safety
+  const dots = [
+    { left: '10%', top: '15%', w: 3, dur: '8s', del: '0s', op: 0.35 },
+    { left: '25%', top: '70%', w: 2, dur: '6s', del: '1s', op: 0.25 },
+    { left: '40%', top: '30%', w: 4, dur: '10s', del: '2s', op: 0.3 },
+    { left: '55%', top: '80%', w: 2, dur: '7s', del: '0.5s', op: 0.2 },
+    { left: '70%', top: '20%', w: 3, dur: '9s', del: '3s', op: 0.3 },
+    { left: '85%', top: '60%', w: 2, dur: '6s', del: '1.5s', op: 0.25 },
+    { left: '15%', top: '45%', w: 3, dur: '11s', del: '4s', op: 0.2 },
+    { left: '60%', top: '50%', w: 2, dur: '8s', del: '2.5s', op: 0.3 },
+    { left: '90%', top: '35%', w: 4, dur: '7s', del: '0s', op: 0.25 },
+    { left: '5%', top: '85%', w: 2, dur: '9s', del: '3.5s', op: 0.2 },
+    { left: '35%', top: '10%', w: 3, dur: '10s', del: '1s', op: 0.3 },
+    { left: '75%', top: '90%', w: 2, dur: '6s', del: '2s', op: 0.25 },
+    { left: '50%', top: '5%', w: 3, dur: '8s', del: '4.5s', op: 0.2 },
+    { left: '20%', top: '55%', w: 2, dur: '7s', del: '0.5s', op: 0.3 },
+    { left: '80%', top: '75%', w: 4, dur: '9s', del: '3s', op: 0.25 },
+  ];
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-      {/* Background Particles */}
+      {/* CSS Animated Particle Background */}
       <div className="absolute inset-0 z-0">
-        <Particles
-          id="tsparticles"
-          init={particlesInit}
-          options={{
-            background: {
-              color: { value: "transparent" },
-            },
-            fpsLimit: 120,
-            interactivity: {
-              events: {
-                onHover: { enable: true, mode: "repulse" },
-                resize: true,
-              },
-              modes: {
-                repulse: { distance: 100, duration: 0.4 },
-              },
-            },
-            particles: {
-              color: { value: "#22c55e" },
-              links: {
-                color: "#22c55e",
-                distance: 150,
-                enable: true,
-                opacity: 0.2,
-                width: 1,
-              },
-              move: {
-                direction: "none",
-                enable: true,
-                outModes: { default: "bounce" },
-                random: false,
-                speed: 1,
-                straight: false,
-              },
-              number: {
-                density: { enable: true, area: 800 },
-                value: 40,
-              },
-              opacity: { value: 0.3 },
-              shape: { type: "circle" },
-              size: { value: { min: 1, max: 3 } },
-            },
-            detectRetina: true,
-          }}
-        />
+        {dots.map((d, i) => (
+          <ParticleDot
+            key={i}
+            style={{
+              left: d.left,
+              top: d.top,
+              width: `${d.w}px`,
+              height: `${d.w}px`,
+              animationDuration: d.dur,
+              animationDelay: d.del,
+              opacity: d.op,
+            }}
+          />
+        ))}
       </div>
 
       <div className="container mx-auto px-6 relative z-10 text-center">
